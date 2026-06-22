@@ -1,0 +1,13 @@
+{
+  "name": "open-browser-sc887",
+  "version": "1.0.0",
+  "description": "Open a real browser with Playwright and navigate to sc887.com",
+  "main": "open-browser.js",
+  "scripts": {
+    "open": "node open-browser.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "playwright-core": "^1.61.0"
+  }
+}
